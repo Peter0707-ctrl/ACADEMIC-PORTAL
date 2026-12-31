@@ -460,7 +460,7 @@ export default function PrimaryPortalHomePage() {
 
         {/* Footer for first page */}
         <footer className="text-center text-xs text-slate-900 font-bold py-3 drop-shadow-xs">
-          &copy; {new Date().getFullYear()} {school.name}. All rights reserved.
+          &copy; {Math.max(2027, new Date().getFullYear())} {school.name}. All rights reserved.
         </footer>
       </div>
     );
@@ -1298,7 +1298,7 @@ export default function PrimaryPortalHomePage() {
           {/* Bottom Copyright & Rights Row */}
           <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-slate-800 font-bold">
             <p>
-              &copy; {new Date().getFullYear()} PRIMARY &amp; NURSERY SCHOOL. All rights reserved.
+              &copy; {Math.max(2027, new Date().getFullYear())} PRIMARY &amp; NURSERY SCHOOL. All rights reserved.
             </p>
             <div className="flex items-center gap-4 text-[11px] text-slate-700 font-semibold">
               <span className="hover:text-slate-900 cursor-pointer">Privacy &amp; Pupil Data Policy</span>
